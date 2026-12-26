@@ -7,7 +7,7 @@ chardet==3.0.4
 cycler==0.10.0
 decorator==4.4.2
 defusedxml==0.6.0
-docutils==0.16
+docutils>=0.23.1
 entrypoints==0.3
 fast-features @ file:///usr3/graduate/baksar/projectx/ADF-Deployment/fast_features/dist/fast_features-0.1.0-cp36-cp36m-linux_x86_64.whl
 h5py==2.10.0
